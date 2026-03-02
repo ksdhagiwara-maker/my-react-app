@@ -7,7 +7,7 @@ function App() {
       <header className="App-header">
         <img src={logo} className="App-logo" alt="logo" />
         <p>
-          Welcome to My React App!
+        Welcome to My **Great** React App!
         </p>
         <p style={{fontSize: '18px', color: '#10B981'}}>
           I'm learning React and Git!
